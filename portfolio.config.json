@@ -1,0 +1,50 @@
+{
+  "identity": {
+    "name": "MD Ahnaf Tahmid",
+    "roleTitle": "Web Designer",
+    "domain": "",
+    "location": "",
+    "timezone": "Asia/Dhaka"
+  },
+  "about": {
+    "headline": "Web Designer",
+    "intro": "I'm MD Ahnaf Tahmid, a 17-year-old web designer.",
+    "bio": [
+      "I’m MD Ahnaf Tahmid, a 17-year-old web designer. This is my personal portfolio, featuring my projects and work."
+    ],
+    "availability": "Age: 17",
+    "contactLabel": "Email",
+    "contactValue": "ahnaftahmidx69@gmail.com",
+    "links": [
+      ["Instagram", "https://www.instagram.com/ahhnnaf/"]
+    ],
+    "scope": ["Web Design"],
+    "blocks": [
+      ["Projects", ["Dream Verse", "Ahnaf Portfolio"]]
+    ]
+  },
+  "projects": [
+    {
+      "slot": "btq",
+      "title": "Dream Verse",
+      "kind": "Personal project",
+      "headline": "A project by MD Ahnaf Tahmid.",
+      "desc": "Dream Verse — a personal project by MD Ahnaf Tahmid.",
+      "role": "Creator",
+      "tags": ["Personal Project"],
+      "captions": ["Project", "Overview"],
+      "url": ""
+    },
+    {
+      "slot": "shield-tower",
+      "title": "Ahnaf Portfolio",
+      "kind": "Portfolio",
+      "headline": "My personal portfolio website.",
+      "desc": "Ahnaf Portfolio — the personal portfolio of MD Ahnaf Tahmid.",
+      "role": "Creator",
+      "tags": ["Portfolio", "Web Design"],
+      "captions": ["Portfolio", "Overview"],
+      "url": ""
+    }
+  ]
+}
